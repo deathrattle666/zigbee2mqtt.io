@@ -28,6 +28,8 @@ pageClass: device-page
 
 ### Reset/Re-pairing
 Long press any key for about 10 seconds until the indicator light starts to flash.
+
+In case of a hard-brick, reset/re-pairing is possible by shortening pin PA00 and GND on the PCB.
 <!-- Notes END: Do not edit below this line -->
 
 
